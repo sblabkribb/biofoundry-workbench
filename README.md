@@ -26,9 +26,11 @@ To use a provider API key with **Workbench (built-in)**, add it in **Settings �
 
 ## Walkthrough · Hand off a plate-reader review
 
-You are picking up a plate-reader review from a colleague. Create an experiment for the handoff, fill in its Workflow and Unit Operation, then bring the sample, previous decisions, and sources into the same project. The footage uses an isolated Workbench vault and synthetic records.
+You are picking up a plate-reader review from a colleague. Create an experiment for the handoff, fill in its Workflow and Unit Operation, then bring the sample, previous decisions, and sources into the same project. The Workbench notebook scenes use an example vault and synthetic records.
 
-The steps below show how to use the official bfworkflow, PartBank, and RAPID services from Workbench.
+The BF Workflow, PartBank, and RAPID chapters show the official services inside Workbench. English captions guide you through the controls shown on each site.
+
+[Full walkthrough MP4](docs/media/walkthrough/en/walkthrough.mp4) · [Watch online by chapter](https://sblabkribb.github.io/biofoundry-workbench/)
 
 [Start a project](#1-start-a-project-and-experiment) · [Build the Workflow](#2-build-the-workflow-and-unit-operation) · [Find a PartBank record](#3-find-the-partbank-reference) · [Use a lab sample](#4-use-the-lab-sample-in-a-note) · [Reuse another chat](#5-reuse-another-workflow-chat) · [Attach selected text](#6-attach-selections-from-a-note-and-chat) · [Bring in a browser result](#7-bring-a-browser-result-into-chat) · [Check BioModel Portal](#8-check-biomodel-portal) · [Cite a RAPID run](#9-cite-an-existing-rapid-run)
 
@@ -46,13 +48,17 @@ In the experiment note, choose **Add workflow**, pick a catalog entry, and give 
 
 To bring your team's templates in, use **Settings › Integrations › Research services › bfworkflow**. Choose the server or desktop app and save its API key. From **Ctrl+P**, run **Sync catalogs from bfworkflow** and review the changes. Use **Create notes from a bfworkflow design** and **Use the notes saved in bfworkflow** to bring existing notes into the experiment. [Open bfworkflow](https://workflow.kbiofoundry.kr/)
 
-**Review a saved design in the browser.** Open a **New browser tab** in the right panel and choose the **bfworkflow** shortcut or enter the site address. Sign in if prompted. Open a saved design, review its Unit Operations, and use **Select element (Ctrl+Shift+S)** to bring a review criterion into the chat. Choose **Insert into note** to save the selection and its source link in the experiment note. [Open bfworkflow](https://workflow.kbiofoundry.kr/)
+**Look up a Unit Operation in the browser.** Open a **New browser tab** in the right panel and choose the **bfworkflow** shortcut. On the dashboard, choose **Unit Operations** and search for its name or ID. The video uses `Liquid Handling`. [Open BF Workflow](https://workflow.kbiofoundry.kr/)
+
+[MP4](docs/media/walkthrough/en/02-workflow.mp4)
 
 ### 3. Find the PartBank reference
 
 **Register the sample in the vault.** Set your **partbank server** or **partbank desktop app** address and API key under **Settings › Integrations › Research services › partbank**, then set **Connection to search**. Open **Samples › partbank**, search for the record, and choose **Import as sample**. PartBank issues keys under **Profile › API Keys**. [Open PartBank](https://partbank.kbiofoundry.kr/)
 
-**Check the original record in the browser.** Open a **New browser tab**, choose the **PartBank** shortcut or enter the site address, and sign in if prompted. Search for the reference and open its record. Use **Select element (Ctrl+Shift+S)** on the record's KID to attach it to the chat. To keep it in a note, choose **Insert into note**, then **Insert as sample reference (PartBank)** if Workbench recognizes the KID. [Open PartBank](https://partbank.kbiofoundry.kr/)
+**Bring a source into the chat.** Open a **New browser tab** and choose **PartBank**. The video highlights the **Registry Overview** heading and uses **Attach selected text** in the browser toolbar. For a specific record, open it and select its KID. When Workbench recognizes the KID, **Insert into note › Insert as sample reference (PartBank)** keeps the reference in the notebook. [Open PartBank](https://partbank.kbiofoundry.kr/registry/overview)
+
+[MP4](docs/media/walkthrough/en/03-partbank.mp4)
 
 ### 4. Use the lab sample in a note
 
@@ -96,7 +102,9 @@ https://github.com/user-attachments/assets/fedc8b44-da8d-46f0-930a-9898092172b1
 
 ### 9. Cite an existing RAPID run
 
-Open **Settings › Integrations › External MCP servers › RAPID**. Save a key from the RAPID **MCP** tab or a KBF sign-in token, then select **Test connection**. Open an existing run in the Workbench browser. Pick the result and choose **Insert into note › Insert RAPID run** when its run ID is recognized. Keep the ID and source alongside the review. [Open RAPID](https://rapid.kbiofoundry.kr/)
+Open **RAPID** in a Workbench browser tab and select **Monitor** to see the run selector and status fields. In your own review, open the run you want to cite and select its ID. When Workbench recognizes it, **Insert into note › Insert RAPID run** saves the ID and source. To connect the RAPID MCP server, use **Settings › Integrations › External MCP servers › RAPID** and select **Test connection** after saving your key. [Open RAPID](https://rapid.kbiofoundry.kr/)
+
+[MP4](docs/media/walkthrough/en/09-rapid.mp4)
 
 ## Everyday controls
 
