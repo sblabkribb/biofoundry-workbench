@@ -30,6 +30,8 @@ Workbench v0.1.5에서는 앱에 모델 API 키를 입력할 필요 없이 ChatG
 
 BF Workflow, PartBank, RAPID는 Workbench 안에서 공식 서비스를 열어 촬영했습니다. 사이트 화면에 나오는 메뉴는 한국어 자막으로 안내합니다.
 
+https://github.com/user-attachments/assets/c7b91e5c-e3b9-41a7-9ab1-8ba5cd3a02bc
+
 [전체 안내 영상 MP4](docs/media/walkthrough/ko/walkthrough.mp4) · [장면별로 보기](https://sblabkribb.github.io/biofoundry-workbench/ko/)
 
 [프로젝트 시작](#1-프로젝트와-실험-만들기) · [workflow 만들기](#2-workflow와-unit-operation-만들기) · [PartBank 찾기](#3-partbank에서-참조-항목-찾기) · [랩샘플 사용](#4-랩샘플을-노트에서-사용하기) · [이전 대화 재사용](#5-다른-workflow의-대화-다시-쓰기) · [선택한 텍스트 첨부](#6-랩노트와-대화에서-선택한-부분-첨부하기) · [브라우저에서 첨부](#7-브라우저에서-고른-결과를-대화에-첨부하기) · [BioModel Portal](#8-biomodel-portal-연결-확인) · [RAPID](#9-기존-rapid-실행을-노트에-인용하기)
@@ -50,6 +52,8 @@ https://github.com/user-attachments/assets/d8238762-e8f2-4c66-8e19-39bb25a24922
 
 **브라우저에서 유닛 오퍼레이션 찾기.** 오른쪽 패널에서 **새 브라우저 탭**을 열고 **bfworkflow** 바로 가기를 선택합니다. 대시보드에서 **Unit Operations 보기**를 누르고 이름이나 ID로 찾습니다. 영상에서는 `Liquid Handling`을 검색합니다. [BF Workflow 열기](https://workflow.kbiofoundry.kr/)
 
+https://github.com/user-attachments/assets/9c95463b-f7f8-4621-90ce-d4bb4fdc3758
+
 [MP4 보기](docs/media/walkthrough/ko/02-workflow.mp4)
 
 ### 3. PartBank에서 참조 항목 찾기
@@ -57,6 +61,8 @@ https://github.com/user-attachments/assets/d8238762-e8f2-4c66-8e19-39bb25a24922
 **보관함에 샘플 등록하기.** **설정 › 연동 › 연구 서비스 › partbank**에서 주소와 API 키를 저장하고 **검색에 쓸 연결**을 고릅니다. **샘플 › partbank**에서 항목을 찾아 **샘플로 가져오기**를 누릅니다. API 키는 PartBank의 **Profile › API Keys**에서 발급합니다. [PartBank 열기](https://partbank.kbiofoundry.kr/)
 
 **원본 정보를 대화에 붙이기.** Workbench의 **새 브라우저 탭**에서 **PartBank**를 엽니다. 영상에서는 **Registry Overview** 제목을 드래그하고 브라우저 도구 모음의 **선택한 텍스트 첨부**를 누릅니다. 특정 항목을 참조하려면 원본을 열고 KID를 선택합니다. Workbench가 KID를 인식하면 **노트에 넣기 › 샘플 참조로 넣기 (PartBank)**로 남길 수 있습니다. [PartBank 열기](https://partbank.kbiofoundry.kr/registry/overview)
+
+https://github.com/user-attachments/assets/c104d248-9eb6-4f9a-883b-8522e116d166
 
 [MP4 보기](docs/media/walkthrough/ko/03-partbank.mp4)
 
@@ -103,6 +109,8 @@ https://github.com/user-attachments/assets/d69627d9-fa85-49a7-abe0-abe7a8d5ebc7
 ### 9. 기존 RAPID 실행을 노트에 인용하기
 
 Workbench 브라우저에서 **RAPID**를 열고 **모니터**를 눌러 실행 선택 메뉴와 상태 표시를 확인합니다. 검토하는 실행을 인용할 때는 해당 기록을 열고 ID를 선택합니다. Workbench가 ID를 인식하면 **노트에 넣기 › RAPID 실행 넣기**로 ID와 출처를 남깁니다. RAPID MCP 연결은 **설정 › 연동 › 외부 MCP 서버 › RAPID**에서 키를 저장한 뒤 **연결 확인**을 누릅니다. [RAPID 열기](https://rapid.kbiofoundry.kr/)
+
+https://github.com/user-attachments/assets/37e7368d-cad1-465f-b3ec-b27fdd2e2d9f
 
 [MP4 보기](docs/media/walkthrough/ko/09-rapid.mp4)
 
